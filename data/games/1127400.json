@@ -1,0 +1,50 @@
+{
+ "id": "1127400",
+ "appid": 1127400,
+ "name": "Mindustry",
+ "slug": "mindustry",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/98714db25e9ef5a6ea3d39cd0709a60aae41e8dd/header.jpg?t=1784823019",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [],
+    "ids": []
+   },
+   "gpu": {
+    "raw": [
+     "Any card with OpenGL 2.0 support and the framebuffer_object extension"
+    ],
+    "ids": [],
+    "capabilityOnly": true
+   },
+   "ramGb": 1,
+   "directX": 9,
+   "storage": {
+    "gb": 0.1953125,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7/8/10",
+    "memory": "1 GB RAM",
+    "graphics": "Any card with OpenGL 2.0 support and the framebuffer_object extension",
+    "storage": "200 MB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [],
+    "ids": []
+   },
+   "gpu": {
+    "raw": [],
+    "ids": []
+   },
+   "raw": {}
+  }
+ },
+ "linux": {
+  "native": true
+ }
+}

@@ -4,7 +4,7 @@
  "name": "Assassin's Creed® Revelations",
  "slug": "assassin-s-creed-revelations",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201870/header.jpg?t=1739176298",
  "requirements": {
   "minimum": {
@@ -19,14 +19,18 @@
    },
    "gpu": {
     "raw": [
-     "256 MB DirectX 9.0–compliant card with Shader Model 4.0 (see supported list)*"
+     "ATI Radeon HD 2600 XT",
+     "Nvidia GeForce 8600 GTS"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "amd-radeon-hd-2600-xt-256mb",
+     "amd-radeon-hd-2600-xt-512mb",
+     "nvidia-geforce-8600-gts-256mb",
+     "nvidia-geforce-8600-gts-512mb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 1.5,
-   "vramGb": 0.25,
-   "directX": 9,
    "storage": {
     "gb": 12,
     "ssd": false
@@ -55,14 +59,18 @@
    },
    "gpu": {
     "raw": [
-     "512 MB DirectX 9.0–compliant card with Shader Model 5.0 (see supported list)*"
+     "ATI Radeon HD 4700",
+     "Nvidia GeForce 8800 GT"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "amd-radeon-hd-4730",
+     "amd-radeon-hd-4750",
+     "amd-radeon-hd-4770",
+     "nvidia-geforce-8800-gt"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 2,
-   "vramGb": 0.5,
-   "directX": 9,
    "storage": {
     "gb": 12,
     "ssd": false

@@ -1,0 +1,80 @@
+{
+ "id": "1206560",
+ "appid": 1206560,
+ "name": "WorldBox - God Simulator",
+ "slug": "worldbox-god-simulator",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206560/header.jpg?t=1727687171",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "2.0 Ghz"
+    ],
+    "ids": [],
+    "estimatedScore": 21
+   },
+   "gpu": {
+    "raw": [
+     "128mb Video Memory",
+     "capable of Shader Model 2.0+"
+    ],
+    "ids": [],
+    "capabilityOnly": true
+   },
+   "ramGb": 2.5,
+   "vramGb": 0.125,
+   "directX": 9,
+   "storage": {
+    "gb": 0.29296875,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10",
+    "processor": "2.0 Ghz",
+    "memory": "2.5 GB RAM",
+    "graphics": "128mb Video Memory, capable of Shader Model 2.0+",
+    "directx": "Version 9.0c",
+    "storage": "300 MB available space",
+    "additional notes": "(╯°□°）╯︵ 🌏"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Dual Core 3.0 Ghz"
+    ],
+    "ids": [],
+    "estimatedScore": 35
+   },
+   "gpu": {
+    "raw": [
+     "256mb Video Memory",
+     "capable of Shader Model 2.0+"
+    ],
+    "ids": [],
+    "capabilityOnly": true
+   },
+   "ramGb": 4,
+   "vramGb": 0.25,
+   "directX": 9,
+   "storage": {
+    "gb": 0.29296875,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10",
+    "processor": "Dual Core 3.0 Ghz",
+    "memory": "4 GB RAM",
+    "graphics": "256mb Video Memory, capable of Shader Model 2.0+",
+    "directx": "Version 9.0c",
+    "storage": "300 MB available space",
+    "additional notes": "(╯°□°）╯︵ 🌏"
+   }
+  }
+ },
+ "linux": {
+  "native": true
+ }
+}

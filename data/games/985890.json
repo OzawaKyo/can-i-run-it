@@ -1,0 +1,83 @@
+{
+ "id": "985890",
+ "appid": 985890,
+ "name": "Streets of Rage 4",
+ "slug": "streets-of-rage-4",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/985890/header.jpg?t=1763718423",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core 2 Duo E8400",
+     "AMD Phenom II X4 965"
+    ],
+    "ids": [
+     "intel-core-2-duo-e8400",
+     "amd-phenom-ii-x4-965-black-edition"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTS 250",
+     "AMD Radeon HD 6670"
+    ],
+    "ids": [
+     "nvidia-geforce-gts-250-g92-426",
+     "nvidia-geforce-gts-250-g92-428",
+     "amd-radeon-hd-6670-512mb",
+     "amd-radeon-hd-6670-1gb",
+     "amd-radeon-hd-6670-2gb"
+    ]
+   },
+   "ramGb": 4,
+   "storage": {
+    "gb": 8,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7",
+    "processor": "Intel Core 2 Duo E8400 | AMD Phenom II X4 965",
+    "memory": "4 GB RAM",
+    "graphics": "NVIDIA GeForce GTS 250 | AMD Radeon HD 6670",
+    "storage": "8 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel i5+"
+    ],
+    "ids": [],
+    "estimatedScore": 50
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GTX 960",
+     "Radeon HD 5750"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-960",
+     "amd-radeon-hd-5750-512mb",
+     "amd-radeon-hd-5750-1gb"
+    ]
+   },
+   "ramGb": 8,
+   "storage": {
+    "gb": 10,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7+",
+    "processor": "Intel i5+",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GTX 960 / Radeon HD 5750 or better",
+    "storage": "10 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "native": true
+ }
+}

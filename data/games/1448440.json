@@ -4,7 +4,7 @@
  "name": "Wo Long: Fallen Dynasty",
  "slug": "wo-long-fallen-dynasty",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448440/header.jpg?t=1792378963",
  "requirements": {
   "minimum": {
@@ -18,10 +18,16 @@
    },
    "gpu": {
     "raw": [
-     "GeForce GTX 1650、Radeon RX 570 4GB 4GB"
+     "Nvidia GeForce GTX 1650",
+     "AMD Radeon RX 570"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-gtx-1650-tu117-300",
+     "nvidia-geforce-gtx-1650-tu117-300-2",
+     "amd-radeon-rx-570-4gb",
+     "amd-radeon-rx-570-8gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 8,
    "vramGb": 4,

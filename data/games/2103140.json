@@ -4,7 +4,7 @@
  "name": "Magicraft",
  "slug": "magicraft",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2103140/c67d87d288165604423bcac5f3857d555f9dabd9/header.jpg?t=1790072393",
  "requirements": {
   "minimum": {
@@ -19,10 +19,12 @@
    },
    "gpu": {
     "raw": [
-     "GeForce GTX 560 Ti (1024 VRAM); Radeon HD 7750 (1024 VRAM)"
+     "GeForce GTX 560 Ti (1024 MB)"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-gtx-560-ti"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 16,
    "directX": 10,
@@ -50,13 +52,19 @@
    },
    "gpu": {
     "raw": [
-     "GeForce GTX 1050 (2048 VRAM); Radeon R9 380 (2048 VRAM)"
+     "GeForce GTX 1050 (2048 MB);",
+     "Radeon R9 380 (2048 MB)"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-gtx-1050-gp107-300",
+     "nvidia-geforce-gtx-1050-gp107-301-k1",
+     "amd-radeon-r9-380",
+     "amd-radeon-r9-380-2gb",
+     "amd-radeon-r9-380-4gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 32,
-   "directX": 9,
    "storage": {
     "gb": 3,
     "ssd": false

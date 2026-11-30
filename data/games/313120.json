@@ -4,7 +4,7 @@
  "name": "Stranded Deep",
  "slug": "stranded-deep",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/313120/header.jpg?t=1785441084",
  "requirements": {
   "minimum": {
@@ -16,8 +16,13 @@
     "estimatedScore": 28
    },
    "gpu": {
-    "raw": [],
-    "ids": []
+    "raw": [
+     "Intel HD Graphics 5500"
+    ],
+    "ids": [
+     "intel-hd-graphics-5500"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 8,
    "vramGb": 2,
@@ -44,8 +49,49 @@
     "estimatedScore": 42
    },
    "gpu": {
-    "raw": [],
-    "ids": []
+    "raw": [
+     "Nvidia GeForce GTX 600 series",
+     "AMD Radeon HD 7000 series"
+    ],
+    "ids": [
+     "amd-radeon-hd-7350-256mb",
+     "amd-radeon-hd-7350-512mb",
+     "amd-radeon-hd-7450-512mb",
+     "amd-radeon-hd-7450-1gb",
+     "amd-radeon-hd-7470-512mb",
+     "amd-radeon-hd-7470-1gb",
+     "amd-radeon-hd-7510",
+     "amd-radeon-hd-7570-512mb",
+     "amd-radeon-hd-7570-1gb",
+     "amd-radeon-hd-7670-512mb",
+     "amd-radeon-hd-7670-1gb",
+     "amd-radeon-hd-7730",
+     "amd-radeon-hd-7750-1gb",
+     "amd-radeon-hd-7750-2gb",
+     "amd-radeon-hd-7750-4gb",
+     "amd-radeon-hd-7770-ghz-edition-1gb",
+     "amd-radeon-hd-7770-ghz-edition-2gb",
+     "amd-radeon-hd-7790-1gb",
+     "amd-radeon-hd-7790-2gb",
+     "amd-radeon-hd-7850-1gb",
+     "amd-radeon-hd-7850-2gb",
+     "amd-radeon-hd-7870-ghz-edition",
+     "amd-radeon-hd-7870-xt",
+     "amd-radeon-hd-7950",
+     "amd-radeon-hd-7950-boost",
+     "amd-radeon-hd-7970-3gb",
+     "amd-radeon-hd-7970-6gb",
+     "amd-radeon-hd-7970-ghz-edition-3gb",
+     "amd-radeon-hd-7970-ghz-edition-6gb",
+     "amd-radeon-hd-7990",
+     "amd-radeon-hd-7310",
+     "amd-radeon-hd-7340",
+     "amd-radeon-hd-7480d",
+     "amd-radeon-hd-7540d",
+     "amd-radeon-hd-7560d",
+     "amd-radeon-hd-7660d"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 8,
    "vramGb": 4,

@@ -4,7 +4,7 @@
  "name": "BONELAB",
  "slug": "bonelab",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/header.jpg?t=1672959398",
  "requirements": {
   "minimum": {
@@ -58,10 +58,16 @@
    },
    "gpu": {
     "raw": [
-     "We recommend a 2070/2060super/1080ti so you can have headroom to play with. Any GPU that ran Boneworks well should be great."
+     "Nvidia GeForce GTX 1080 TI",
+     "Nvidia GeForce RTX 2060 SUPER",
+     "Nvidia GeForce RTX 2070"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-gtx-1080-ti",
+     "nvidia-geforce-rtx-2060-super",
+     "nvidia-geforce-rtx-2070"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 16,
    "directX": 11,

@@ -1,0 +1,94 @@
+{
+ "id": "1029780",
+ "appid": 1029780,
+ "name": "Going Medieval",
+ "slug": "going-medieval",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1029780/e2cae122ca4663db2108808148d2793eef2f3e0f/header.jpg?t=1795442544",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5-9400F",
+     "AMD Ryzen 5 2600"
+    ],
+    "ids": [
+     "intel-core-i5-9400f",
+     "amd-ryzen-5-2600"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1050 Ti () 4GB",
+     "AMD Radeon RX 580 () 4GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1050-ti",
+     "amd-radeon-rx-580-4gb"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 4,
+   "directX": 11,
+   "storage": {
+    "gb": 2,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 (64-bit)",
+    "processor": "Intel Core i5-9400F or AMD Ryzen 5 2600",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1050 Ti (4 GB) or AMD Radeon RX 580 (4 GB)",
+    "directx": "Version 11",
+    "storage": "2 GB available space",
+    "sound card": "Windows Compatible Audio Device"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5-10600K",
+     "i7-10700",
+     "AMD Ryzen 5 3600 XT"
+    ],
+    "ids": [
+     "intel-core-i5-10600k",
+     "intel-core-i7-10700",
+     "amd-ryzen-5-3600xt"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1660 Super",
+     "RTX 2060",
+     "AMD Radeon RX 6600 XT"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1660-super",
+     "nvidia-geforce-rtx-2060-tu106-200a-ka",
+     "nvidia-geforce-rtx-2060-tu106-300-ka",
+     "amd-radeon-rx-6600-xt"
+    ]
+   },
+   "ramGb": 16,
+   "directX": 11,
+   "storage": {
+    "gb": 2,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 / Windows 11 (64-bit)",
+    "processor": "Intel Core i5-10600K / i7-10700 or AMD Ryzen 5 3600 XT",
+    "memory": "16 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1660 Super / RTX 2060 or AMD Radeon RX 6600 XT",
+    "directx": "Version 11",
+    "storage": "2 GB available space",
+    "sound card": "Windows Compatible Audio Device"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

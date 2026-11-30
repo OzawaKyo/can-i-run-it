@@ -6143,7 +6143,7 @@
   "id": "nvidia-quadro-p1000-laptop",
   "kind": "gpu",
   "name": "Quadro P1000 Laptop",
-  "score": 1883,
+  "score": 1867,
   "vramGb": 4,
   "directX": 12.1,
   "laptop": true
@@ -7075,6 +7075,12 @@
   "id": "nvidia-l40-gpu-accelerator",
   "kind": "gpu",
   "name": "L40 GPU accelerator",
+  "vramGb": 48
+ },
+ {
+  "id": "nvidia-l40s-gpu-accelerator",
+  "kind": "gpu",
+  "name": "L40S GPU accelerator",
   "vramGb": 48
  },
  {
@@ -11769,9 +11775,9 @@
   "laptop": true
  },
  {
-  "id": "amd-radeon-rx-6550s-laptop",
+  "id": "amd-radeon-rx-6550s-dead-link-laptop",
   "kind": "gpu",
-  "name": "Radeon RX 6550S Laptop",
+  "name": "Radeon RX 6550S[dead link] Laptop",
   "score": 4414,
   "vramGb": 4,
   "directX": 12,
@@ -11796,9 +11802,9 @@
   "laptop": true
  },
  {
-  "id": "amd-radeon-rx-6600s-laptop",
+  "id": "amd-radeon-rx-6600s-dead-link-laptop",
   "kind": "gpu",
-  "name": "Radeon RX 6600S Laptop",
+  "name": "Radeon RX 6600S[dead link] Laptop",
   "score": 7304,
   "vramGb": 4,
   "directX": 12,
@@ -11823,9 +11829,9 @@
   "laptop": true
  },
  {
-  "id": "amd-radeon-rx-6650m",
+  "id": "amd-radeon-rx-6650m-dead-link",
   "kind": "gpu",
-  "name": "Radeon RX 6650M",
+  "name": "Radeon RX 6650M[dead link]",
   "score": 8304,
   "vramGb": 8,
   "directX": 12,
@@ -11850,9 +11856,9 @@
   "laptop": true
  },
  {
-  "id": "amd-radeon-rx-6700m",
+  "id": "amd-radeon-rx-6700m-dead-link",
   "kind": "gpu",
-  "name": "Radeon RX 6700M",
+  "name": "Radeon RX 6700M[dead link]",
   "score": 10121,
   "vramGb": 10,
   "directX": 12,

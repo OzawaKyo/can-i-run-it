@@ -1,0 +1,82 @@
+{
+ "id": "1062090",
+ "appid": 1062090,
+ "name": "Timberborn",
+ "slug": "timberborn",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1062090/eeb2babf15cbf4ebc175316a5d3e42a060f3d97c/header.jpg?t=1788438437",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "4-core 1.7 GHz"
+    ],
+    "ids": [],
+    "estimatedScore": 24
+   },
+   "gpu": {
+    "raw": [
+     "GeForce GTX 950",
+     "Radeon R9 380"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-950",
+     "amd-radeon-r9-380",
+     "amd-radeon-r9-380-2gb",
+     "amd-radeon-r9-380-4gb"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 3,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 or newer",
+    "processor": "4-core 1.7 GHz or better",
+    "memory": "8 GB RAM",
+    "graphics": "GeForce GTX 950, Radeon R9 380 or similar",
+    "directx": "Version 11",
+    "storage": "3 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "4-core 2.9 GHz"
+    ],
+    "ids": [],
+    "estimatedScore": 40
+   },
+   "gpu": {
+    "raw": [
+     "GeForce RTX 2070",
+     "Radeon RX 5700"
+    ],
+    "ids": [
+     "nvidia-geforce-rtx-2070",
+     "amd-radeon-rx-5700"
+    ]
+   },
+   "ramGb": 16,
+   "directX": 11,
+   "storage": {
+    "gb": 5,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 11 or newer",
+    "processor": "4-core 2.9 GHz or better",
+    "memory": "16 GB RAM",
+    "graphics": "GeForce RTX 2070, Radeon RX 5700 or similar",
+    "directx": "Version 11",
+    "storage": "5 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "platinum"
+ }
+}

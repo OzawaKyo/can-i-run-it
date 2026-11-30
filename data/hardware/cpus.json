@@ -1577,10 +1577,34 @@
   "score": 141
  },
  {
+  "id": "intel-xeon-e-2186g",
+  "kind": "cpu",
+  "name": "Xeon E 2186G",
+  "score": 133
+ },
+ {
+  "id": "intel-xeon-e-2176g",
+  "kind": "cpu",
+  "name": "Xeon E 2176G",
+  "score": 132
+ },
+ {
   "id": "intel-core-i7-8700k",
   "kind": "cpu",
   "name": "Core i7-8700K",
   "score": 132
+ },
+ {
+  "id": "intel-xeon-e-2146g",
+  "kind": "cpu",
+  "name": "Xeon E 2146G",
+  "score": 126
+ },
+ {
+  "id": "intel-xeon-e-2136",
+  "kind": "cpu",
+  "name": "Xeon E 2136",
+  "score": 125
  },
  {
   "id": "intel-core-i7-8700",
@@ -1599,6 +1623,12 @@
   "kind": "cpu",
   "name": "Core i5-8600K",
   "score": 111
+ },
+ {
+  "id": "intel-xeon-e-2126g",
+  "kind": "cpu",
+  "name": "Xeon E 2126G",
+  "score": 113
  },
  {
   "id": "intel-core-i5-8600",
@@ -1637,10 +1667,46 @@
   "score": 79
  },
  {
+  "id": "intel-xeon-e-2174g",
+  "kind": "cpu",
+  "name": "Xeon E 2174G",
+  "score": 112
+ },
+ {
+  "id": "intel-xeon-e-2144g",
+  "kind": "cpu",
+  "name": "Xeon E 2144G",
+  "score": 107
+ },
+ {
+  "id": "intel-xeon-e-2134",
+  "kind": "cpu",
+  "name": "Xeon E 2134",
+  "score": 107
+ },
+ {
   "id": "intel-core-i3-8350k",
   "kind": "cpu",
   "name": "Core i3-8350K",
   "score": 91
+ },
+ {
+  "id": "intel-xeon-e-2124g",
+  "kind": "cpu",
+  "name": "Xeon E 2124G",
+  "score": 98
+ },
+ {
+  "id": "intel-xeon-e-2124",
+  "kind": "cpu",
+  "name": "Xeon E 2124",
+  "score": 94
+ },
+ {
+  "id": "intel-xeon-e-2104g",
+  "kind": "cpu",
+  "name": "Xeon E 2104G",
+  "score": 73
  },
  {
   "id": "intel-core-i3-8300",
@@ -1671,6 +1737,54 @@
   "kind": "cpu",
   "name": "Core i3-8100T",
   "score": 71
+ },
+ {
+  "id": "intel-pentium-gold-g5600",
+  "kind": "cpu",
+  "name": "Pentium Gold G5600",
+  "score": 78
+ },
+ {
+  "id": "intel-pentium-gold-g5500",
+  "kind": "cpu",
+  "name": "Pentium Gold G5500",
+  "score": 76
+ },
+ {
+  "id": "intel-pentium-gold-g5400",
+  "kind": "cpu",
+  "name": "Pentium Gold G5400",
+  "score": 74
+ },
+ {
+  "id": "intel-pentium-gold-g5500t",
+  "kind": "cpu",
+  "name": "Pentium Gold G5500T",
+  "score": 64
+ },
+ {
+  "id": "intel-pentium-gold-g5400t",
+  "kind": "cpu",
+  "name": "Pentium Gold G5400T",
+  "score": 62
+ },
+ {
+  "id": "intel-celeron-g4920",
+  "kind": "cpu",
+  "name": "Celeron G4920",
+  "score": 61
+ },
+ {
+  "id": "intel-celeron-g4900",
+  "kind": "cpu",
+  "name": "Celeron G4900",
+  "score": 59
+ },
+ {
+  "id": "intel-celeron-g4900t",
+  "kind": "cpu",
+  "name": "Celeron G4900T",
+  "score": 55
  },
  {
   "id": "intel-core-i9-9900ks",
@@ -3147,6 +3261,12 @@
   "kind": "cpu",
   "name": "Core Ultra 7 265T",
   "score": 177
+ },
+ {
+  "id": "intel-core-ultra-7-260k",
+  "kind": "cpu",
+  "name": "Core Ultra 7 260K",
+  "score": 205
  },
  {
   "id": "intel-core-ultra-5-250k-plus",
@@ -9619,9 +9739,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-5-5500h",
+  "id": "amd-ryzen-5-5500h-dead-link",
   "kind": "cpu",
-  "name": "Ryzen 5 5500H",
+  "name": "Ryzen 5 5500H[dead link]",
   "score": 122,
   "laptop": true
  },
@@ -9731,16 +9851,16 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-7-pro-7730u",
+  "id": "amd-ryzen-7-pro-dead-link-7730u",
   "kind": "cpu",
-  "name": "Ryzen 7 (PRO) 7730U",
+  "name": "Ryzen 7 (PRO[dead link]) 7730U",
   "score": 160,
   "laptop": true
  },
  {
-  "id": "amd-ryzen-5-pro-7530u",
+  "id": "amd-ryzen-5-pro-dead-link-7530u",
   "kind": "cpu",
-  "name": "Ryzen 5 (PRO) 7530U",
+  "name": "Ryzen 5 (PRO[dead link]) 7530U",
   "score": 141,
   "laptop": true
  },
@@ -9752,9 +9872,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-3-pro-7330u",
+  "id": "amd-ryzen-3-pro-dead-link-7330u",
   "kind": "cpu",
-  "name": "Ryzen 3 (PRO) 7330U",
+  "name": "Ryzen 3 (PRO[dead link]) 7330U",
   "score": 118,
   "laptop": true
  },
@@ -9766,9 +9886,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-7-7735h",
+  "id": "amd-ryzen-7-7735h-dead-link",
   "kind": "cpu",
-  "name": "Ryzen 7 7735H",
+  "name": "Ryzen 7 7735H[dead link]",
   "score": 182,
   "laptop": true
  },
@@ -9794,9 +9914,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-7-7435h",
+  "id": "amd-ryzen-7-7435h-dead-link",
   "kind": "cpu",
-  "name": "Ryzen 7 7435H",
+  "name": "Ryzen 7 7435H[dead link]",
   "score": 173,
   "laptop": true
  },
@@ -9808,9 +9928,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-5-7535h",
+  "id": "amd-ryzen-5-7535h-dead-link",
   "kind": "cpu",
-  "name": "Ryzen 5 7535H",
+  "name": "Ryzen 5 7535H[dead link]",
   "score": 154,
   "laptop": true
  },
@@ -9829,9 +9949,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-5-7235h",
+  "id": "amd-ryzen-5-7235h-dead-link",
   "kind": "cpu",
-  "name": "Ryzen 5 7235H",
+  "name": "Ryzen 5 7235H[dead link]",
   "score": 121,
   "laptop": true
  },
@@ -10645,33 +10765,33 @@
   "score": 128
  },
  {
-  "id": "amd-ryzen-embedded-7945",
+  "id": "amd-ryzen-embedded-7945-dead-link",
   "kind": "cpu",
-  "name": "Ryzen Embedded 7945",
+  "name": "Ryzen Embedded 7945[dead link]",
   "score": 221
  },
  {
-  "id": "amd-ryzen-embedded-7745",
+  "id": "amd-ryzen-embedded-7745-dead-link",
   "kind": "cpu",
-  "name": "Ryzen Embedded 7745",
+  "name": "Ryzen Embedded 7745[dead link]",
   "score": 219
  },
  {
-  "id": "amd-ryzen-embedded-7700x",
+  "id": "amd-ryzen-embedded-7700x-dead-link",
   "kind": "cpu",
-  "name": "Ryzen Embedded 7700X",
+  "name": "Ryzen Embedded 7700X[dead link]",
   "score": 231
  },
  {
-  "id": "amd-ryzen-embedded-7645",
+  "id": "amd-ryzen-embedded-7645-dead-link",
   "kind": "cpu",
-  "name": "Ryzen Embedded 7645",
+  "name": "Ryzen Embedded 7645[dead link]",
   "score": 185
  },
  {
-  "id": "amd-ryzen-embedded-7600x",
+  "id": "amd-ryzen-embedded-7600x-dead-link",
   "kind": "cpu",
-  "name": "Ryzen Embedded 7600X",
+  "name": "Ryzen Embedded 7600X[dead link]",
   "score": 199
  },
  {
@@ -11083,27 +11203,27 @@
   "score": 15
  },
  {
-  "id": "amd-sempron-3850",
+  "id": "amd-sempron-3850-dead-link",
   "kind": "cpu",
-  "name": "Sempron 3850",
+  "name": "Sempron 3850[dead link]",
   "score": 16
  },
  {
-  "id": "amd-athlon-5150",
+  "id": "amd-athlon-5150-dead-link",
   "kind": "cpu",
-  "name": "Athlon 5150",
+  "name": "Athlon 5150[dead link]",
   "score": 20
  },
  {
-  "id": "amd-athlon-5350",
+  "id": "amd-athlon-5350-dead-link",
   "kind": "cpu",
-  "name": "Athlon 5350",
+  "name": "Athlon 5350[dead link]",
   "score": 26
  },
  {
-  "id": "amd-athlon-5370",
+  "id": "amd-athlon-5370-dead-link",
   "kind": "cpu",
-  "name": "Athlon 5370",
+  "name": "Athlon 5370[dead link]",
   "score": 28
  },
  {
@@ -11155,9 +11275,9 @@
   "score": 51
  },
  {
-  "id": "amd-a4-pro-7350b",
+  "id": "amd-a4-pro-7350b-dead-link",
   "kind": "cpu",
-  "name": "A4 Pro-7350B",
+  "name": "A4 Pro-7350B[dead link]",
   "score": 43
  },
  {
@@ -11239,9 +11359,9 @@
   "score": 51
  },
  {
-  "id": "amd-a10-pro-7800b",
+  "id": "amd-a10-pro-7800b-dead-link",
   "kind": "cpu",
-  "name": "A10 Pro-7800B",
+  "name": "A10 Pro-7800B[dead link]",
   "score": 51
  },
  {
@@ -11301,7 +11421,7 @@
  {
   "id": "amd-a6-7480-citation-needed",
   "kind": "cpu",
-  "name": "A6-7480[citation needed]",
+  "name": "A6-7480[citation needed ]",
   "score": 46
  },
  {
@@ -12105,9 +12225,9 @@
   "laptop": true
  },
  {
-  "id": "amd-ryzen-3-pro-2300u",
+  "id": "amd-ryzen-3-pro-2300u-dead-link",
   "kind": "cpu",
-  "name": "Ryzen 3 Pro 2300U",
+  "name": "Ryzen 3 Pro 2300U[dead link]",
   "laptop": true
  },
  {
@@ -12267,65 +12387,65 @@
   "laptop": true
  },
  {
-  "id": "amd-e1-2100",
+  "id": "amd-e1-2100-dead-link",
   "kind": "cpu",
-  "name": "E1-2100",
+  "name": "E1-2100[dead link]",
   "score": 10,
   "laptop": true
  },
  {
-  "id": "amd-e1-2200",
+  "id": "amd-e1-2200-dead-link",
   "kind": "cpu",
-  "name": "E1-2200",
+  "name": "E1-2200[dead link]",
   "score": 11,
   "laptop": true
  },
  {
-  "id": "amd-e1-2500",
+  "id": "amd-e1-2500-dead-link",
   "kind": "cpu",
-  "name": "E1-2500",
+  "name": "E1-2500[dead link]",
   "score": 15,
   "laptop": true
  },
  {
-  "id": "amd-e2-3000",
+  "id": "amd-e2-3000-dead-link",
   "kind": "cpu",
-  "name": "E2-3000",
+  "name": "E2-3000[dead link]",
   "score": 17,
   "laptop": true
  },
  {
-  "id": "amd-e2-3800",
+  "id": "amd-e2-3800-dead-link",
   "kind": "cpu",
-  "name": "E2-3800",
+  "name": "E2-3800[dead link]",
   "score": 16,
   "laptop": true
  },
  {
-  "id": "amd-a4-5000",
+  "id": "amd-a4-5000-dead-link",
   "kind": "cpu",
-  "name": "A4-5000",
+  "name": "A4-5000[dead link]",
   "score": 19,
   "laptop": true
  },
  {
-  "id": "amd-a4-5100",
+  "id": "amd-a4-5100-dead-link",
   "kind": "cpu",
-  "name": "A4-5100",
+  "name": "A4-5100[dead link]",
   "score": 19,
   "laptop": true
  },
  {
-  "id": "amd-a6-5200",
+  "id": "amd-a6-5200-dead-link",
   "kind": "cpu",
-  "name": "A6-5200",
+  "name": "A6-5200[dead link]",
   "score": 25,
   "laptop": true
  },
  {
-  "id": "amd-a4-pro-3340b",
+  "id": "amd-a4-pro-3340b-dead-link",
   "kind": "cpu",
-  "name": "A4 Pro-3340B",
+  "name": "A4 Pro-3340B[dead link]",
   "score": 28,
   "laptop": true
  },
@@ -12351,9 +12471,9 @@
   "laptop": true
  },
  {
-  "id": "amd-e1-6010",
+  "id": "amd-e1-6010-dead-link",
   "kind": "cpu",
-  "name": "E1-6010",
+  "name": "E1-6010[dead link]",
   "score": 14,
   "laptop": true
  },
@@ -12372,9 +12492,9 @@
   "laptop": true
  },
  {
-  "id": "amd-a4-6210",
+  "id": "amd-a4-6210-dead-link",
   "kind": "cpu",
-  "name": "A4-6210",
+  "name": "A4-6210[dead link]",
   "score": 23,
   "laptop": true
  },
@@ -12386,58 +12506,58 @@
   "laptop": true
  },
  {
-  "id": "amd-a6-6310",
+  "id": "amd-a6-6310-dead-link",
   "kind": "cpu",
-  "name": "A6-6310",
+  "name": "A6-6310[dead link]",
   "score": 23,
   "laptop": true
  },
  {
-  "id": "amd-a8-6410",
+  "id": "amd-a8-6410-dead-link",
   "kind": "cpu",
-  "name": "A8-6410",
+  "name": "A8-6410[dead link]",
   "score": 25,
   "laptop": true
  },
  {
-  "id": "amd-e1-7010",
+  "id": "amd-e1-7010-dead-link",
   "kind": "cpu",
-  "name": "E1-7010",
+  "name": "E1-7010[dead link]",
   "score": 20,
   "laptop": true
  },
  {
-  "id": "amd-e2-7110",
+  "id": "amd-e2-7110-dead-link",
   "kind": "cpu",
-  "name": "E2-7110",
+  "name": "E2-7110[dead link]",
   "score": 29,
   "laptop": true
  },
  {
-  "id": "amd-a4-7210",
+  "id": "amd-a4-7210-dead-link",
   "kind": "cpu",
-  "name": "A4-7210",
+  "name": "A4-7210[dead link]",
   "score": 29,
   "laptop": true
  },
  {
-  "id": "amd-a6-7310",
+  "id": "amd-a6-7310-dead-link",
   "kind": "cpu",
-  "name": "A6-7310",
+  "name": "A6-7310[dead link]",
   "score": 32,
   "laptop": true
  },
  {
-  "id": "amd-a8-7410",
+  "id": "amd-a8-7410-dead-link",
   "kind": "cpu",
-  "name": "A8-7410",
+  "name": "A8-7410[dead link]",
   "score": 35,
   "laptop": true
  },
  {
-  "id": "amd-a4-pro-3350b",
+  "id": "amd-a4-pro-3350b-dead-link",
   "kind": "cpu",
-  "name": "A4 PRO-3350B",
+  "name": "A4 PRO-3350B[dead link]",
   "score": 32,
   "laptop": true
  },
@@ -12550,9 +12670,9 @@
   "laptop": true
  },
  {
-  "id": "amd-pro-a4-5350b",
+  "id": "amd-pro-a4-5350b-dead-link",
   "kind": "cpu",
-  "name": "Pro A4-5350B",
+  "name": "Pro A4-5350B[dead link]",
   "laptop": true
  },
  {
@@ -12562,9 +12682,9 @@
   "laptop": true
  },
  {
-  "id": "amd-pro-a6-8350b",
+  "id": "amd-pro-a6-8350b-dead-link",
   "kind": "cpu",
-  "name": "Pro A6-8350B",
+  "name": "Pro A6-8350B[dead link]",
   "laptop": true
  },
  {
@@ -12589,9 +12709,9 @@
   "laptop": true
  },
  {
-  "id": "amd-athlon-silver-3050c",
+  "id": "amd-athlon-silver-3050c-dead-link",
   "kind": "cpu",
-  "name": "Athlon Silver 3050C",
+  "name": "Athlon Silver 3050C[dead link]",
   "score": 52,
   "laptop": true
  },

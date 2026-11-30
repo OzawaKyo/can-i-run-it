@@ -4,7 +4,7 @@
  "name": "SILENT HILL 2",
  "slug": "silent-hill-2",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
  "requirements": {
   "minimum": {
@@ -60,10 +60,14 @@
    },
    "gpu": {
     "raw": [
-     "NVIDIA GeForce 2080RTX",
-     "AMD Radeon 6800XT"
+     "Nvidia GeForce RTX 2080",
+     "AMD Radeon RX 6800 XT"
     ],
-    "ids": []
+    "ids": [
+     "nvidia-geforce-rtx-2080",
+     "amd-radeon-rx-6800-xt"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 16,
    "directX": 12,

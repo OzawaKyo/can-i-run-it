@@ -1,0 +1,64 @@
+{
+ "id": "1180380",
+ "appid": 1180380,
+ "name": "Stay Out",
+ "slug": "stay-out",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180380/7001492718e3b2c198d1fdc6c3413ae1a4c6d741/header.jpg?t=1793180594",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5",
+     "AMD Ryzen 5 (or better)"
+    ],
+    "ids": [],
+    "estimatedScore": 50
+   },
+   "gpu": {
+    "raw": [
+     "GeForce 1050Ti",
+     "AMD RX570 with memory (or better) 3GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1050-ti",
+     "amd-radeon-rx-570-4gb",
+     "amd-radeon-rx-570-8gb"
+    ]
+   },
+   "ramGb": 7.8125,
+   "vramGb": 3,
+   "directX": 9,
+   "storage": {
+    "gb": 21,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 (64-bit)",
+    "processor": "Intel Core i5 / AMD Ryzen 5 (or better)",
+    "memory": "8000 MB RAM",
+    "graphics": "GeForce 1050Ti / AMD RX570 with 3Gb memory (or better)",
+    "directx": "Version 9.0",
+    "network": "Broadband Internet connection",
+    "storage": "21 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [],
+    "ids": []
+   },
+   "gpu": {
+    "raw": [],
+    "ids": []
+   },
+   "raw": {}
+  }
+ },
+ "linux": {
+  "protonTier": "silver",
+  "antiCheat": "broken",
+  "antiCheatSlug": "stay-out"
+ }
+}

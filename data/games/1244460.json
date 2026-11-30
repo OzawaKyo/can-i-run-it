@@ -1,0 +1,87 @@
+{
+ "id": "1244460",
+ "appid": 1244460,
+ "name": "Jurassic World Evolution 2",
+ "slug": "jurassic-world-evolution-2",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel i5-4590/AMD FX 8370"
+    ],
+    "ids": [
+     "intel-core-i5-4590",
+     "amd-fx-8370"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "( VRAM) NVIDIA GeForce GTX 1050Ti (Legacy GPU: GeForce GTX 960) 4GB",
+     "AMD Radeon RX 470"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1050-ti",
+     "amd-radeon-rx-470-4gb",
+     "amd-radeon-rx-470-8gb"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 4,
+   "directX": 12,
+   "storage": {
+    "gb": 14,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64bit (min version 1809)",
+    "processor": "Intel i5-4590/AMD FX 8370",
+    "memory": "8 GB RAM",
+    "graphics": "(4GB VRAM) NVIDIA GeForce GTX 1050Ti (Legacy GPU: GeForce GTX 960) / AMD Radeon RX 470",
+    "directx": "Version 12",
+    "storage": "14 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel i7-5775C/AMD Ryzen 5 1500X"
+    ],
+    "ids": [
+     "intel-core-i7-5775c",
+     "amd-ryzen-5-1500x"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "( VRAM) NVIDIA GeForce GTX 1070 6GB",
+     "AMD RX 570 () 8GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1070",
+     "amd-radeon-rx-570-8gb"
+    ]
+   },
+   "ramGb": 12,
+   "vramGb": 6,
+   "directX": 12,
+   "storage": {
+    "gb": 14,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64bit (min version 1809)",
+    "processor": "Intel i7-5775C/AMD Ryzen 5 1500X",
+    "memory": "12 GB RAM",
+    "graphics": "(6GB VRAM) NVIDIA GeForce GTX 1070 / AMD RX 570 (8GB)",
+    "directx": "Version 12",
+    "storage": "14 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

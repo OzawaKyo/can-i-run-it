@@ -4,7 +4,7 @@
  "name": "Dead Island 2",
  "slug": "dead-island-2",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/934700/header.jpg?t=1790170542",
  "requirements": {
   "minimum": {
@@ -20,11 +20,15 @@
    },
    "gpu": {
     "raw": [
-     "Radeon R9 390X (8192 VRAM)",
-     "GeForce GTX 1060 (6144 VRAM)"
+     "AMD Radeon R9 390X",
+     "Nvidia GeForce GTX 1060"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "amd-radeon-r9-390x",
+     "nvidia-geforce-gtx-1060",
+     "nvidia-geforce-gtx-1060-6-gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 10,
    "directX": 12,

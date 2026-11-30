@@ -4,7 +4,7 @@
  "name": "Dead Space™ 2",
  "slug": "dead-space-2",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47780/header.jpg?t=1782255426",
  "requirements": {
   "minimum": {
@@ -36,6 +36,24 @@
     "storage": "At least 10GB of hard drive space for installation, plus additional space for saved games",
     "graphics": "NVIDIA GeForce 6800 or better (7300, 7600 GS, and 8500 are below minimum system requirements), ATI X1600 Pro or better (X1300, X1300 Pro and HD2400 are below minimum system requirements), 256MB Video Card and Shader Model 3.0 required",
     "directx": "DirectX 9.0c"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core 2 Duo",
+     "AMD Athlon 64 X2 5200+"
+    ],
+    "ids": [],
+    "estimatedScore": 10,
+    "source": "pcgamingwiki"
+   },
+   "gpu": {
+    "raw": [],
+    "ids": []
+   },
+   "raw": {
+    "processor": "Intel Core 2 Duo / AMD Athlon 64 X2 5200+"
    }
   }
  },

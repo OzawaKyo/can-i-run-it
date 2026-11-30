@@ -1,0 +1,79 @@
+{
+ "id": "1149620",
+ "appid": 1149620,
+ "name": "Gas Station Simulator",
+ "slug": "gas-station-simulator",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149620/ba073f748dc99c26ea9bf8e2eacda8ef449802a2/header.jpg?t=1793204580",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i3 3.0 GHz",
+     "Ryzen 3xxx"
+    ],
+    "ids": [],
+    "estimatedScore": 41
+   },
+   "gpu": {
+    "raw": [
+     "Nvidia GeForce GTX 960 VRAM 4GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-960"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 4,
+   "directX": 11,
+   "storage": {
+    "gb": 10,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64-bit",
+    "processor": "Intel Core i3 3.0 GHz or Ryzen 3xxx",
+    "memory": "8 GB RAM",
+    "graphics": "Nvidia GeForce GTX 960 4GB VRAM",
+    "directx": "Version 11",
+    "storage": "10 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5 (recent generation)"
+    ],
+    "ids": [],
+    "estimatedScore": 50
+   },
+   "gpu": {
+    "raw": [
+     "NVidia GeForce GTX 1070 VRAM 6GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1070"
+    ]
+   },
+   "ramGb": 16,
+   "vramGb": 6,
+   "directX": 12,
+   "storage": {
+    "gb": 15,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 11 64-bit",
+    "processor": "Intel Core i5 (recent generation)",
+    "memory": "16 GB RAM",
+    "graphics": "NVidia GeForce GTX 1070 or better 6GB VRAM",
+    "directx": "Version 12",
+    "storage": "15 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

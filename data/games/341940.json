@@ -4,7 +4,7 @@
  "name": "Hatred",
  "slug": "hatred",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341940/header.jpg?t=1792502044",
  "requirements": {
   "minimum": {
@@ -50,11 +50,13 @@
   "recommended": {
    "cpu": {
     "raw": [
-     "AMD Octa-Core",
-     "Intel Quad-Core processor running at 3.4 GHz (AMD FX X8 8350 or Intel Core i5 3570 architectures are recommended)"
+     "Intel Core i5-3570 or newer architectures",
+     "AMD FX X8 8350"
     ],
-    "ids": [],
-    "estimatedScore": 47
+    "ids": [
+     "intel-core-i5-3570"
+    ],
+    "source": "pcgamingwiki"
    },
    "gpu": {
     "raw": [

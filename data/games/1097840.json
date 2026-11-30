@@ -1,0 +1,101 @@
+{
+ "id": "1097840",
+ "appid": 1097840,
+ "name": "Gears 5",
+ "slug": "gears-5",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/header.jpg?t=1780003997",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "AMD FX-6000 series",
+     "Intel i3 Skylake"
+    ],
+    "ids": [
+     "amd-fx-6100",
+     "amd-fx-6120",
+     "amd-fx-6130",
+     "amd-fx-6200",
+     "amd-fx-6300",
+     "amd-fx-6330",
+     "amd-fx-6350"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "AMD Radeon R9 280",
+     "NVIDIA GeForce GTX 760 (Windows 10)",
+     "NVIDIA GeForce GTX 1050 (Windows 7)"
+    ],
+    "ids": [
+     "amd-radeon-r9-280",
+     "nvidia-geforce-gtx-760",
+     "nvidia-geforce-gtx-1050-gp107-300",
+     "nvidia-geforce-gtx-1050-gp107-301-k1"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 12,
+   "storage": {
+    "gb": 80,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7 SP1 64-bit, Windows 10 64-bit",
+    "processor": "AMD FX-6000 series | Intel i3 Skylake",
+    "memory": "8 GB RAM",
+    "graphics": "AMD Radeon R9 280 | NVIDIA GeForce GTX 760 (Windows 10) | NVIDIA GeForce GTX 1050 (Windows 7)",
+    "directx": "Version 12",
+    "network": "Broadband Internet connection",
+    "storage": "80 GB available space",
+    "sound card": "DirectX compatible"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "AMD Ryzen 3",
+     "Intel i5 Skylake"
+    ],
+    "ids": [],
+    "estimatedScore": 50
+   },
+   "gpu": {
+    "raw": [
+     "AMD Radeon RX 570",
+     "NVIDIA GeForce GTX 970 (Windows 10)",
+     "NVIDIA GeForce GTX 1660ti (Windows 7)"
+    ],
+    "ids": [
+     "amd-radeon-rx-570-4gb",
+     "amd-radeon-rx-570-8gb",
+     "nvidia-geforce-gtx-970",
+     "nvidia-geforce-gtx-1660-ti"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 12,
+   "storage": {
+    "gb": 80,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64-bit",
+    "processor": "AMD Ryzen 3 | Intel i5 Skylake",
+    "memory": "8 GB RAM",
+    "graphics": "AMD Radeon RX 570 | NVIDIA GeForce GTX 970 (Windows 10) | NVIDIA GeForce GTX 1660ti (Windows 7)",
+    "directx": "Version 12",
+    "network": "Broadband Internet connection",
+    "storage": "80 GB available space",
+    "sound card": "DirectX compatible"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold",
+  "antiCheat": "running",
+  "antiCheatSlug": "gears-5"
+ }
+}

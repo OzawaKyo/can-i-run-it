@@ -1,0 +1,87 @@
+{
+ "id": "1124300",
+ "appid": 1124300,
+ "name": "HUMANKIND™",
+ "slug": "humankind",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1124300/header.jpg?t=1787683756",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel i5 4th generation",
+     "AMD FX-8300"
+    ],
+    "ids": [
+     "amd-fx-8300"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GTX 770",
+     "AMD R9 290"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-770",
+     "amd-radeon-r9-290"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 25,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7, 64-bit",
+    "processor": "Intel i5 4th generation / AMD FX-8300",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GTX 770 / AMD R9 290",
+    "directx": "Version 11",
+    "storage": "25 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel i5 6th generation (or better)",
+     "AMD Ryzen 5 1600 (or better)"
+    ],
+    "ids": [
+     "amd-ryzen-5-1600",
+     "amd-ryzen-5-1600-af"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GTX 1060 (or better)",
+     "AMD RX 5500-XT (or better)"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1060",
+     "nvidia-geforce-gtx-1060-6-gb",
+     "amd-radeon-rx-5500-xt-4gb",
+     "amd-radeon-rx-5500-xt-8gb"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 25,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7, 64-bit",
+    "processor": "Intel i5 6th generation (or better) / AMD Ryzen 5 1600 (or better)",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GTX 1060 (or better) / AMD RX 5500-XT (or better)",
+    "directx": "Version 11",
+    "storage": "25 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

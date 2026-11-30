@@ -4,17 +4,20 @@
  "name": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
  "slug": "spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/969990/header.jpg?t=1754079607",
  "requirements": {
   "minimum": {
    "cpu": {
     "raw": [
-     "AMD",
-     "Intel CPU running at 2.8 GHz (AMD Phenom II X4 925 or Intel i3-4130 are recommended)"
+     "Intel Core i3-4130 2.8 GHz",
+     "AMD Phenom II X4 925 2.8 GHz"
     ],
-    "ids": [],
-    "estimatedScore": 29
+    "ids": [
+     "intel-core-i3-4130",
+     "amd-phenom-ii-x4-925"
+    ],
+    "source": "pcgamingwiki"
    },
    "gpu": {
     "raw": [
@@ -47,11 +50,14 @@
   "recommended": {
    "cpu": {
     "raw": [
-     "AMD",
-     "Intel processor running at 3.5 GHz (AMD FX-6300 series or Intel Core i3-8100 is recommended)."
+     "Intel Core i3-8100 3.5 GHz",
+     "AMD FX-6300 3.5 GHz"
     ],
-    "ids": [],
-    "estimatedScore": 36
+    "ids": [
+     "intel-core-i3-8100",
+     "amd-fx-6300"
+    ],
+    "source": "pcgamingwiki"
    },
    "gpu": {
     "raw": [

@@ -4,7 +4,7 @@
  "name": "Max Payne",
  "slug": "max-payne",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12140/header.jpg?t=1737136163",
  "requirements": {
   "minimum": {
@@ -37,6 +37,26 @@
     "directx version": "DirectX 8.0",
     "storage": "830 MB Hard Drive Space for full install, 530 MB for minimum install",
     "sound card": "DirectSound compatible sound card"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "700 MHz"
+    ],
+    "ids": [],
+    "estimatedScore": 7,
+    "source": "pcgamingwiki"
+   },
+   "gpu": {
+    "raw": [],
+    "ids": []
+   },
+   "ramGb": 0.125,
+   "vramGb": 0.03125,
+   "raw": {
+    "processor": "700 MHz",
+    "memory": "128 MB"
    }
   }
  },

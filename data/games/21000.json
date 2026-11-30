@@ -4,7 +4,7 @@
  "name": "LEGO® Batman™: The Videogame",
  "slug": "lego-batman-the-videogame",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21000/header.jpg?t=1794606586",
  "requirements": {
   "minimum": {
@@ -31,6 +31,25 @@
     "processor": "Intel P3 1.5 GHz or AMD Athlon XP",
     "memory": "256 MB RAM, 512 MB RAM required for Windows Vista",
     "graphics": "128 MB with Shader Model 2.0 capability (Shader Model 3.0 recommended)"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Pentium 4 3.0 GHz",
+     "AMD Athlon 64 4000+"
+    ],
+    "ids": [],
+    "estimatedScore": 10,
+    "source": "pcgamingwiki"
+   },
+   "gpu": {
+    "raw": [],
+    "ids": []
+   },
+   "vramGb": 0.5,
+   "raw": {
+    "processor": "Intel Pentium 4 3.0 GHz / AMD Athlon 64 4000+"
    }
   }
  },

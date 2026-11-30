@@ -1,0 +1,74 @@
+{
+ "id": "994280",
+ "appid": 994280,
+ "name": "Gujian3(古剑奇谭三)",
+ "slug": "gujian3",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994280/header.jpg?t=1726190820",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5 4590"
+    ],
+    "ids": [
+     "intel-core-i5-4590"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 750Ti"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-750-ti"
+    ]
+   },
+   "ramGb": 8,
+   "storage": {
+    "gb": 40,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7(SP1)/8/10 64-bit",
+    "processor": "Intel Core i5 4590",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 750Ti",
+    "network": "Broadband Internet connection",
+    "storage": "40 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i7 6700"
+    ],
+    "ids": [
+     "intel-core-i7-6700"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1060 6G"
+    ],
+    "ids": []
+   },
+   "ramGb": 16,
+   "storage": {
+    "gb": 40,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7(SP1)/8/10 64-bit",
+    "processor": "Intel Core i7 6700",
+    "memory": "16 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1060 6G",
+    "network": "Broadband Internet connection",
+    "storage": "40 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

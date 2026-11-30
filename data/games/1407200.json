@@ -4,8 +4,8 @@
  "name": "World of Tanks",
  "slug": "world-of-tanks",
  "source": "steam",
- "updatedAt": "2026-11-16",
- "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/819fc92f7ddb96ef10792a6d72382c5b814d671a/header.jpg?t=1793879118",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/819fc92f7ddb96ef10792a6d72382c5b814d671a/header.jpg?t=1795004013",
  "requirements": {
   "minimum": {
    "cpu": {

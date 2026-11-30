@@ -1,0 +1,90 @@
+{
+ "id": "1084600",
+ "appid": 1084600,
+ "name": "My Time at Sandrock",
+ "slug": "my-time-at-sandrock",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i3-2100",
+     "AMD FX-6300"
+    ],
+    "ids": [
+     "intel-core-i3-2100",
+     "amd-fx-6300"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "Nvidia GeForce GTX760",
+     "AMD Radeon 7950"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-760",
+     "amd-radeon-hd-7950"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 50,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Win 10",
+    "processor": "Intel Core i3-2100 | AMD FX-6300",
+    "memory": "8 GB RAM",
+    "graphics": "Nvidia GeForce GTX760 | AMD Radeon 7950",
+    "directx": "Version 11",
+    "storage": "50 GB available space",
+    "additional notes": "Recommend installing Sandrock on SSD ; Minimum System Requirements might change in the future"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i7-9700K",
+     "AMD Ryzen 7 2700X"
+    ],
+    "ids": [
+     "intel-core-i7-9700k",
+     "amd-ryzen-7-2700x"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "Nvidia GeForce GTX1060",
+     "AMD Radeon RX 580"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1060",
+     "nvidia-geforce-gtx-1060-6-gb",
+     "amd-radeon-rx-580-4gb",
+     "amd-radeon-rx-580-8gb"
+    ]
+   },
+   "ramGb": 16,
+   "directX": 11,
+   "storage": {
+    "gb": 50,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Win 10",
+    "processor": "Intel Core i7-9700K | AMD Ryzen 7 2700X",
+    "memory": "16 GB RAM",
+    "graphics": "Nvidia GeForce GTX1060 | AMD Radeon RX 580",
+    "directx": "Version 11",
+    "storage": "50 GB available space",
+    "additional notes": "Recommend installing Sandrock on SSD ; Recommended System Requirements might change in the future"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "platinum"
+ }
+}

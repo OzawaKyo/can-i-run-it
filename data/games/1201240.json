@@ -1,0 +1,78 @@
+{
+ "id": "1201240",
+ "appid": 1201240,
+ "name": "BLEACH Brave Souls",
+ "slug": "bleach-brave-souls",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1201240/336f91c739eade3980dfc706b887dfc6b3c72dff/header.jpg?t=1788340955",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel(R) Core(TM) i5-2520M"
+    ],
+    "ids": [
+     "intel-core-i5-2520m"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "Intel(R) HD Graphics"
+    ],
+    "ids": []
+   },
+   "ramGb": 4,
+   "directX": 11,
+   "storage": {
+    "gb": 5,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 11(64bit)",
+    "processor": "Intel(R) Core(TM) i5-2520M",
+    "memory": "4 GB RAM",
+    "graphics": "Intel(R) HD Graphics",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "5 GB available space",
+    "sound card": "on board"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel(R) Core(TM) i5-8265U"
+    ],
+    "ids": [
+     "intel-core-i5-8265u"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "Intel(R) HD Graphics"
+    ],
+    "ids": []
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 5,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 11(64bit)",
+    "processor": "Intel(R) Core(TM) i5-8265U",
+    "memory": "8 GB RAM",
+    "graphics": "Intel(R) HD Graphics",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "5 GB available space",
+    "sound card": "on board"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

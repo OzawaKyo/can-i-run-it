@@ -4,8 +4,8 @@
  "name": "Black Mesa",
  "slug": "black-mesa",
  "source": "steam",
- "updatedAt": "2026-11-16",
- "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362890/674b9a0e7b31996efd5032dc15e695dbf457d71d/header.jpg?t=1794499734",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/362890/d20df1f51d7569184d35367daaed267ec078a6a3/header_alt_assets_3.jpg?t=1794939413",
  "requirements": {
   "minimum": {
    "cpu": {
@@ -26,7 +26,7 @@
    "vramGb": 2,
    "directX": 9,
    "storage": {
-    "gb": 20,
+    "gb": 35,
     "ssd": false
    },
    "raw": {
@@ -36,7 +36,7 @@
     "graphics": "2 GB Dedicated Video Card or Greater",
     "directx": "Version 9.0c",
     "network": "Broadband Internet connection",
-    "storage": "20 GB available space"
+    "storage": "35 GB available space"
    }
   },
   "recommended": {
@@ -58,7 +58,7 @@
    "vramGb": 4,
    "directX": 9,
    "storage": {
-    "gb": 20,
+    "gb": 35,
     "ssd": false
    },
    "raw": {
@@ -68,7 +68,7 @@
     "graphics": "4 GB Dedicated Video Card or Greater",
     "directx": "Version 9.0c",
     "network": "Broadband Internet connection",
-    "storage": "20 GB available space"
+    "storage": "35 GB available space"
    }
   }
  },

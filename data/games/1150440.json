@@ -1,0 +1,93 @@
+{
+ "id": "1150440",
+ "appid": 1150440,
+ "name": "Aliens: Dark Descent",
+ "slug": "aliens-dark-descent",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150440/header.jpg?t=1757943677",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "AMD FX-6300",
+     "Intel Core i3-6100"
+    ],
+    "ids": [
+     "amd-fx-6300",
+     "intel-core-i3-6100"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "AMD Radeon R9 380",
+     "NVIDIA GeForce GTX 960"
+    ],
+    "ids": [
+     "amd-radeon-r9-380",
+     "amd-radeon-r9-380-2gb",
+     "amd-radeon-r9-380-4gb",
+     "nvidia-geforce-gtx-960"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 3,
+   "directX": 12,
+   "storage": {
+    "gb": 60,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 or 11",
+    "processor": "AMD FX-6300 / Intel Core i3-6100",
+    "memory": "8 GB RAM",
+    "graphics": "3 GB VRAM, AMD Radeon R9 380 / NVIDIA GeForce GTX 960",
+    "directx": "Version 12",
+    "storage": "60 GB available space",
+    "additional notes": "30 FPS, 1920x1080 in low"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "AMD Ryzen 7 1800X",
+     "Intel Core i7-9700K"
+    ],
+    "ids": [
+     "amd-ryzen-7-1800x",
+     "intel-core-i7-9700k"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "AMD Radeon RX 5600 XT",
+     "NVIDIA GeForce RTX 2060"
+    ],
+    "ids": [
+     "amd-radeon-rx-5600-xt",
+     "nvidia-geforce-rtx-2060-tu106-200a-ka",
+     "nvidia-geforce-rtx-2060-tu106-300-ka"
+    ]
+   },
+   "ramGb": 16,
+   "vramGb": 6,
+   "directX": 12,
+   "storage": {
+    "gb": 60,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 or 11",
+    "processor": "AMD Ryzen 7 1800X / Intel Core i7-9700K",
+    "memory": "16 GB RAM",
+    "graphics": "6 GB VRAM, AMD Radeon RX 5600 XT / NVIDIA GeForce RTX 2060",
+    "directx": "Version 12",
+    "storage": "60 GB available space",
+    "additional notes": "60 FPS, 1920x1080 in epic. SSD Recommended"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "platinum"
+ }
+}

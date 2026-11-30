@@ -4,7 +4,7 @@
  "name": "FINAL FANTASY® XIII",
  "slug": "final-fantasy-xiii",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292120/header.jpg?t=1775176878",
  "requirements": {
   "minimum": {
@@ -17,9 +17,27 @@
    },
    "gpu": {
     "raw": [
-     "NVIDIA Geforce 8 Series/ ATI Radeon HD 2000 series VRAM 256MB"
+     "Nvidia GeForce 8 Series",
+     "ATI Radeon HD 2000 series"
     ],
-    "ids": []
+    "ids": [
+     "amd-radeon-hd-2350",
+     "amd-radeon-hd-2400-pro-128mb",
+     "amd-radeon-hd-2400-pro-256mb",
+     "amd-radeon-hd-2400-pro-512mb",
+     "amd-radeon-hd-2400-xt",
+     "amd-radeon-hd-2600-pro-256mb",
+     "amd-radeon-hd-2600-pro-512mb",
+     "amd-radeon-hd-2600-xt-256mb",
+     "amd-radeon-hd-2600-xt-512mb",
+     "amd-radeon-hd-2900-gt-256mb",
+     "amd-radeon-hd-2900-gt-512mb",
+     "amd-radeon-hd-2900-pro-512mb",
+     "amd-radeon-hd-2900-pro-1gb",
+     "amd-radeon-hd-2900-xt-512mb",
+     "amd-radeon-hd-2900-xt-1gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 1,
    "directX": 9,
@@ -48,10 +66,16 @@
    },
    "gpu": {
     "raw": [
-     "NVIDIA Geforce GTX 460/ ATI Radeon HD 5870"
+     "Nvidia GeForce GTX 460",
+     "AMD Radeon HD 5870"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-gtx-460-gf104-300-ka",
+     "nvidia-geforce-gtx-460-gf104-325",
+     "amd-radeon-hd-5870-1gb",
+     "amd-radeon-hd-5870-2gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 2,
    "directX": 9,

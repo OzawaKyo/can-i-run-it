@@ -4,15 +4,17 @@
  "name": "Cell to Singularity - Evolution Never Ends",
  "slug": "cell-to-singularity-evolution-never-ends",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977400/18df06775ff7263f490958666e07d99240799cce/header.jpg?t=1794435777",
  "requirements": {
   "minimum": {
    "cpu": {
     "raw": [
-     "1 gigahertz (GHz)"
+     "1 GHz"
     ],
-    "ids": []
+    "ids": [],
+    "estimatedScore": 10,
+    "source": "pcgamingwiki"
    },
    "gpu": {
     "raw": [

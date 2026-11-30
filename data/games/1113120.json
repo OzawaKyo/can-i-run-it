@@ -1,0 +1,89 @@
+{
+ "id": "1113120",
+ "appid": 1113120,
+ "name": "IXION",
+ "slug": "ixion",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113120/header.jpg?t=1733140180",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5-3570K",
+     "AMD FX-8310"
+    ],
+    "ids": [
+     "intel-core-i5-3570k",
+     "amd-fx-8310"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "GTX 1060 4GB",
+     "Radeon RX 590"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1060",
+     "nvidia-geforce-gtx-1060-6-gb",
+     "amd-radeon-rx-590"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 4,
+   "directX": 12,
+   "storage": {
+    "gb": 20,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64-bit",
+    "processor": "Intel Core i5-3570K or AMD FX-8310",
+    "memory": "8 GB RAM",
+    "graphics": "GTX 1060 4GB or Radeon RX 590",
+    "directx": "Version 12",
+    "storage": "20 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i7-4790",
+     "AMD Ryzen 3 3200G"
+    ],
+    "ids": [
+     "intel-core-i7-4790",
+     "amd-ryzen-3-3200g"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "RTX 2060 6GB",
+     "Radeon RX 5700"
+    ],
+    "ids": [
+     "nvidia-geforce-rtx-2060-tu106-200a-ka",
+     "amd-radeon-rx-5700"
+    ]
+   },
+   "ramGb": 16,
+   "vramGb": 6,
+   "directX": 12,
+   "storage": {
+    "gb": 20,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64-bit",
+    "processor": "Intel Core i7-4790 or AMD Ryzen 3 3200G",
+    "memory": "16 GB RAM",
+    "graphics": "RTX 2060 6GB or Radeon RX 5700",
+    "directx": "Version 12",
+    "storage": "20 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

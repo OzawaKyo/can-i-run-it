@@ -1,0 +1,57 @@
+{
+ "id": "1106840",
+ "appid": 1106840,
+ "name": "Hydroneer",
+ "slug": "hydroneer",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1106840/header.jpg?t=1777546952",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Quad-Core 64-bit Intel",
+     "AMD processor",
+     "2.4 GHZ CPU"
+    ],
+    "ids": [],
+    "estimatedScore": 25
+   },
+   "gpu": {
+    "raw": [
+     "DirectX 11 dedicated video card 1GB"
+    ],
+    "ids": [],
+    "capabilityOnly": true
+   },
+   "ramGb": 8,
+   "vramGb": 1,
+   "directX": 11,
+   "storage": {
+    "gb": 10,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10",
+    "processor": "Quad-Core 64-bit Intel or AMD processor, 2.4 GHZ CPU",
+    "memory": "8 GB RAM",
+    "graphics": "1 GB DirectX 11 dedicated video card",
+    "storage": "10 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [],
+    "ids": []
+   },
+   "gpu": {
+    "raw": [],
+    "ids": []
+   },
+   "raw": {}
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

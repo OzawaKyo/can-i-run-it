@@ -1,0 +1,44 @@
+{
+ "id": "1139980",
+ "appid": 1139980,
+ "name": "Travellers Rest",
+ "slug": "travellers-rest",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139980/4f7daf4884589291ef49f35248d41f76e9b4d967/header.jpg?t=1793007805",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "SSE2 instruction set support"
+    ],
+    "ids": []
+   },
+   "gpu": {
+    "raw": [
+     "dedicated video card with shader model 4.0+ 1GB"
+    ],
+    "ids": [],
+    "capabilityOnly": true
+   },
+   "ramGb": 8,
+   "vramGb": 1,
+   "directX": 10,
+   "storage": {
+    "gb": 2,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7 (SP1+)",
+    "processor": "SSE2 instruction set support",
+    "memory": "8 GB RAM",
+    "graphics": "1 GB dedicated video card with shader model 4.0+",
+    "directx": "Version 10",
+    "storage": "2 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "platinum"
+ }
+}

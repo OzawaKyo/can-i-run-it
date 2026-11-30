@@ -1,0 +1,94 @@
+{
+ "id": "1222730",
+ "appid": 1222730,
+ "name": "STAR WARS™: Squadrons",
+ "slug": "star-wars-squadrons",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222730/header.jpg?t=1781890166",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Ryzen 3 1300X/i5 6600k"
+    ],
+    "ids": [
+     "amd-ryzen-3-1300x",
+     "intel-core-i5-6600k"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "Nvidia GeForce GTX 660",
+     "AMD Radeon HD 7850"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-660",
+     "amd-radeon-hd-7850-1gb",
+     "amd-radeon-hd-7850-2gb"
+    ],
+    "source": "pcgamingwiki"
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 40,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64-bit",
+    "processor": "Ryzen 3 1300X or better/i5 6600k or better",
+    "memory": "8 GB RAM",
+    "graphics": "Radeon HD 7850 or better/GeForce GTX 660 or better",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "40 GB available space",
+    "vr support": "SteamVR. Keyboard or gamepad required"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Ryzen 7 2700X/ i7-7700"
+    ],
+    "ids": [
+     "amd-ryzen-7-2700x",
+     "intel-core-i7-7700"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "Nvidia GeForce GTX 1060",
+     "AMD Radeon RX 480"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1060",
+     "nvidia-geforce-gtx-1060-6-gb",
+     "amd-radeon-rx-480-4gb",
+     "amd-radeon-rx-480-8gb"
+    ],
+    "source": "pcgamingwiki"
+   },
+   "ramGb": 16,
+   "directX": 11,
+   "storage": {
+    "gb": 40,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64-bit",
+    "processor": "Ryzen 7 2700X or better/ i7-7700 or better",
+    "memory": "16 GB RAM",
+    "graphics": "Radeon RX 480 (Non-VR/Minimum VR) or Radeon RX 570 (Recommended VR)/GeForce GTX 1060(Non-VR/Minimum VR) or GeForce GTX 1070 (Recommended VR)",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "40 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold",
+  "antiCheat": "supported",
+  "antiCheatSlug": "star-wars-squadrons"
+ }
+}

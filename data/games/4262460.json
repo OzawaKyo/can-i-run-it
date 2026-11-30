@@ -1,0 +1,94 @@
+{
+ "id": "4262460",
+ "appid": 4262460,
+ "name": "ROB RUN",
+ "slug": "rob-run",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5-6600K",
+     "AMD Ryzen R5 1600 processor"
+    ],
+    "ids": [
+     "intel-core-i5-6600k",
+     "amd-ryzen-5-1600",
+     "amd-ryzen-5-1600-af"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1050 Ti",
+     "AMD Radeon RX 580",
+     "Intel Arc A380"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1050-ti",
+     "amd-radeon-rx-580-4gb",
+     "amd-radeon-rx-580-8gb",
+     "intel-arc-a380"
+    ]
+   },
+   "ramGb": 12,
+   "directX": 11,
+   "storage": {
+    "gb": 20,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 or later",
+    "processor": "Intel Core i5-6600K or AMD Ryzen R5 1600 processor",
+    "memory": "12 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 580 or Intel Arc A380",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "20 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5-9600K",
+     "AMD Ryzen 5 3600 processor"
+    ],
+    "ids": [
+     "intel-core-i5-9600k",
+     "amd-ryzen-5-3600"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce RTX 2070",
+     "AMD Radeon RX 5700 XT",
+     "Intel Arc B570"
+    ],
+    "ids": [
+     "nvidia-geforce-rtx-2070",
+     "amd-radeon-rx-5700-xt",
+     "intel-arc-b570"
+    ]
+   },
+   "ramGb": 16,
+   "directX": 11,
+   "storage": {
+    "gb": 20,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 or later",
+    "processor": "Intel Core i5-9600K or AMD Ryzen 5 3600 processor",
+    "memory": "16 GB RAM",
+    "graphics": "NVIDIA GeForce RTX 2070 or AMD Radeon RX 5700 XT or Intel Arc B570",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "20 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "borked"
+ }
+}

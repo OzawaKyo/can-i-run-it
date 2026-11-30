@@ -1,0 +1,89 @@
+{
+ "id": "1088850",
+ "appid": 1088850,
+ "name": "Marvel's Guardians of the Galaxy",
+ "slug": "marvel-s-guardians-of-the-galaxy",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/bdbf8be37e665ba0e6f44111e3665d280f13ed16/header.jpg?t=1780588517",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "AMD Ryzen 5 1400",
+     "Intel Core i5-4460"
+    ],
+    "ids": [
+     "amd-ryzen-5-1400",
+     "intel-core-i5-4460"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1060 6GB",
+     "AMD Radeon RX 570"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1060-6-gb",
+     "amd-radeon-rx-570-4gb",
+     "amd-radeon-rx-570-8gb"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 6,
+   "directX": 12,
+   "storage": {
+    "gb": 80,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64 bit Build 1903",
+    "processor": "AMD Ryzen 5 1400 / Intel Core i5-4460",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 570",
+    "directx": "Version 12",
+    "storage": "80 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "AMD Ryzen 5 1600",
+     "Intel Core i7-4790"
+    ],
+    "ids": [
+     "amd-ryzen-5-1600",
+     "amd-ryzen-5-1600-af",
+     "intel-core-i7-4790"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1660 Super",
+     "AMD Radeon RX 590"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1660-super",
+     "amd-radeon-rx-590"
+    ]
+   },
+   "ramGb": 16,
+   "directX": 12,
+   "storage": {
+    "gb": 80,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64 bit Build 1903",
+    "processor": "AMD Ryzen 5 1600 / Intel Core i7-4790",
+    "memory": "16 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1660 Super / AMD Radeon RX 590",
+    "directx": "Version 12",
+    "storage": "80 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

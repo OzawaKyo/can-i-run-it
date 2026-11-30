@@ -4,7 +4,7 @@
  "name": "Need for Speed™ Most Wanted",
  "slug": "need-for-speed-most-wanted",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262560/header.jpg?t=1777484382",
  "requirements": {
   "minimum": {
@@ -17,9 +17,15 @@
    },
    "gpu": {
     "raw": [
-     "DirectX 10.1 compatible with 512 MB RAM (ATI RADEON 3000, 4000, 5000 OR 6000 series, with ATI RADEON 3870 performance)"
+     "Nvidia GeForce 8800 GT",
+     "ATI Radeon HD 3870"
     ],
-    "ids": []
+    "ids": [
+     "nvidia-geforce-8800-gt",
+     "amd-radeon-hd-3870-512mb",
+     "amd-radeon-hd-3870-1gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 2,
    "storage": {
@@ -45,13 +51,17 @@
    },
    "gpu": {
     "raw": [
-     "DirectX 11 compatible with 1024 MB RAM (NVIDIA GEFORCE GTX 560 or ATI RADEON 6950)"
+     "Nvidia GeForce GTX 560",
+     "AMD Radeon HD 6950"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-gtx-560",
+     "amd-radeon-hd-6950-1gb",
+     "amd-radeon-hd-6950-2gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 4,
-   "directX": 9,
    "storage": {
     "gb": 20,
     "ssd": false

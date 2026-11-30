@@ -1,0 +1,86 @@
+{
+ "id": "1017900",
+ "appid": 1017900,
+ "name": "Age of Empires: Definitive Edition",
+ "slug": "age-of-empires-definitive-edition",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017900/header.jpg?t=1763053714",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "1.8 Ghz+ Dual Core i5"
+    ],
+    "ids": [],
+    "estimatedScore": 50
+   },
+   "gpu": {
+    "raw": [
+     "DirectX 11.0 compatible card with Direct3D Feature Level 11_0 support and of free memory - Intel: HD 4000 (Ivy Bridge CPU)or better GPU - nVidia: GT 430 desktop GPU 1GB",
+     "or GT 425M mobile GPU - AMD: Radeon HD 5500 Desktop GPU",
+     "or Mobility Radeon 5650 mobile GPU"
+    ],
+    "ids": [
+     "intel-hd-graphics-4000",
+     "amd-mobility-radeon-hd-5650"
+    ]
+   },
+   "ramGb": 4,
+   "vramGb": 1,
+   "directX": 11,
+   "storage": {
+    "gb": 20,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64bit",
+    "processor": "1.8 Ghz+ Dual Core or greater i5 or AMD equivalent",
+    "memory": "4 GB RAM",
+    "graphics": "DirectX 11.0 compatible card with Direct3D Feature Level 11_0 or higher support and 1GB of free memory - Intel: HD 4000 (Ivy Bridge CPU)or better GPU - nVidia: GT 430 or better desktop GPU, or GT 425M or better mobile GPU - AMD: Radeon HD 5500 or better Desktop GPU, or Mobility Radeon 5650 or better mobile GPU",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "20 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "2.4 Ghz i5 (4 HW threads)"
+    ],
+    "ids": [],
+    "estimatedScore": 25
+   },
+   "gpu": {
+    "raw": [
+     "Nvidia GeForce GTX 650",
+     "ATI Radeon HD 5850"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-650",
+     "amd-radeon-hd-5850-1gb",
+     "amd-radeon-hd-5850-2gb"
+    ],
+    "source": "pcgamingwiki"
+   },
+   "ramGb": 16,
+   "directX": 11,
+   "storage": {
+    "gb": 20,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 64bit",
+    "processor": "2.4 Ghz i5 or greater (4 HW threads)",
+    "memory": "16 GB RAM",
+    "graphics": "Nvidia GTX 650; AMD HD 5850",
+    "directx": "Version 11",
+    "network": "Broadband Internet connection",
+    "storage": "20 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

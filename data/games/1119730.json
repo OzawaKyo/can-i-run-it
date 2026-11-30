@@ -1,0 +1,148 @@
+{
+ "id": "1119730",
+ "appid": 1119730,
+ "name": "Ranch Simulator: Build, Hunt, Farm",
+ "slug": "ranch-simulator-build-hunt-farm",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119730/edbc791f576913bd2b7d3aeeed8bc5dd73614872/header.jpg?t=1790339525",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel Core i5-3570K",
+     "AMD FX-8310"
+    ],
+    "ids": [
+     "intel-core-i5-3570k",
+     "amd-fx-8310"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce RTX series",
+     "Radeon 500 series"
+    ],
+    "ids": [
+     "amd-radeon-520-1gb",
+     "amd-radeon-520-2gb",
+     "amd-radeon-530-1gb-weston",
+     "amd-radeon-530-1gb-weston-2",
+     "amd-radeon-530-2gb-weston",
+     "amd-radeon-530-2gb-weston-2",
+     "amd-radeon-530-4gb-weston",
+     "amd-radeon-530-4gb-weston-2",
+     "amd-radeon-rx-540-2gb",
+     "amd-radeon-rx-540-4gb",
+     "amd-radeon-rx-550-2gb",
+     "amd-radeon-rx-550-4gb",
+     "amd-radeon-rx-550x-2gb",
+     "amd-radeon-rx-550x-4gb",
+     "amd-radeon-rx-550x-640sp-2gb",
+     "amd-radeon-rx-550x-640sp-4gb",
+     "amd-radeon-rx-560d-2gb",
+     "amd-radeon-rx-560d-4gb",
+     "amd-radeon-rx-560-2gb-polaris-21",
+     "amd-radeon-rx-560-2gb-polaris-21-2",
+     "amd-radeon-rx-560-4gb-polaris-21",
+     "amd-radeon-rx-560-4gb-polaris-21-2",
+     "amd-radeon-rx-560-xt-4gb",
+     "amd-radeon-rx-560-xt-8gb",
+     "amd-radeon-rx-570-4gb",
+     "amd-radeon-rx-570-8gb",
+     "amd-radeon-rx-580-4gb",
+     "amd-radeon-rx-580-8gb",
+     "amd-radeon-rx-590-gme",
+     "amd-radeon-rx-590",
+     "amd-firepro-d500",
+     "amd-radeon-sky-500",
+     "amd-radeon-pro-v520"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 12,
+   "storage": {
+    "gb": 15,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 (64-bit versions only)",
+    "processor": "Intel Core i5-3570K or AMD FX-8310",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GeForce RTX series / Radeon 500 series or above",
+    "directx": "Version 12",
+    "storage": "15 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel Core i7-4790",
+     "AMD Ryzen 3 3200G"
+    ],
+    "ids": [
+     "intel-core-i7-4790",
+     "amd-ryzen-3-3200g"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce RTX series",
+     "Radeon 500 series"
+    ],
+    "ids": [
+     "amd-radeon-520-1gb",
+     "amd-radeon-520-2gb",
+     "amd-radeon-530-1gb-weston",
+     "amd-radeon-530-1gb-weston-2",
+     "amd-radeon-530-2gb-weston",
+     "amd-radeon-530-2gb-weston-2",
+     "amd-radeon-530-4gb-weston",
+     "amd-radeon-530-4gb-weston-2",
+     "amd-radeon-rx-540-2gb",
+     "amd-radeon-rx-540-4gb",
+     "amd-radeon-rx-550-2gb",
+     "amd-radeon-rx-550-4gb",
+     "amd-radeon-rx-550x-2gb",
+     "amd-radeon-rx-550x-4gb",
+     "amd-radeon-rx-550x-640sp-2gb",
+     "amd-radeon-rx-550x-640sp-4gb",
+     "amd-radeon-rx-560d-2gb",
+     "amd-radeon-rx-560d-4gb",
+     "amd-radeon-rx-560-2gb-polaris-21",
+     "amd-radeon-rx-560-2gb-polaris-21-2",
+     "amd-radeon-rx-560-4gb-polaris-21",
+     "amd-radeon-rx-560-4gb-polaris-21-2",
+     "amd-radeon-rx-560-xt-4gb",
+     "amd-radeon-rx-560-xt-8gb",
+     "amd-radeon-rx-570-4gb",
+     "amd-radeon-rx-570-8gb",
+     "amd-radeon-rx-580-4gb",
+     "amd-radeon-rx-580-8gb",
+     "amd-radeon-rx-590-gme",
+     "amd-radeon-rx-590",
+     "amd-firepro-d500",
+     "amd-radeon-sky-500",
+     "amd-radeon-pro-v520"
+    ]
+   },
+   "ramGb": 12,
+   "directX": 12,
+   "storage": {
+    "gb": 15,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 (64-bit versions only)",
+    "processor": "Intel Core i7-4790 or AMD Ryzen 3 3200G",
+    "memory": "12 GB RAM",
+    "graphics": "NVIDIA GeForce RTX series / Radeon 500 series or above",
+    "directx": "Version 12",
+    "storage": "15 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

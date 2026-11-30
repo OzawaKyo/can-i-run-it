@@ -1,0 +1,83 @@
+{
+ "id": "1222690",
+ "appid": 1222690,
+ "name": "Dragon Age™ Inquisition",
+ "slug": "dragon-age-inquisition",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222690/header.jpg?t=1779987585",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "AMD Quad core @ 2.5 GHz/Intel Quad core @ 2.0 GHz"
+    ],
+    "ids": [],
+    "estimatedScore": 35
+   },
+   "gpu": {
+    "raw": [
+     "AMD Radeon HD 4870/Nvidia GeForce 8800 GT"
+    ],
+    "ids": [
+     "amd-radeon-hd-4870-512mb",
+     "amd-radeon-hd-4870-1gb",
+     "amd-radeon-hd-4870-2gb",
+     "nvidia-geforce-8800-gt"
+    ]
+   },
+   "ramGb": 4,
+   "directX": 10,
+   "storage": {
+    "gb": 26,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7 or 8.1, 64-bit",
+    "processor": "AMD Quad core @ 2.5 GHz/Intel Quad core @ 2.0 GHz",
+    "memory": "4 GB RAM",
+    "graphics": "AMD Radeon HD 4870/Nvidia GeForce 8800 GT",
+    "directx": "Version 10",
+    "storage": "26 GB available space"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "AMD Six core @ 3.2 GHz/ix core @ 3.2 GHz Processor (Intel): Quad core @ 3.0 GHz"
+    ],
+    "ids": [],
+    "estimatedScore": 45
+   },
+   "gpu": {
+    "raw": [
+     "AMD Radeon HD 7870",
+     "R9 270/Nvidia GeForce GTX 660"
+    ],
+    "ids": [
+     "amd-radeon-hd-7870-ghz-edition",
+     "amd-radeon-hd-7870-xt",
+     "amd-radeon-r9-270",
+     "nvidia-geforce-gtx-660"
+    ]
+   },
+   "ramGb": 8,
+   "directX": 11,
+   "storage": {
+    "gb": 26,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 7 or 8.1, 64-bit",
+    "processor": "AMD Six core @ 3.2 GHz/ix core @ 3.2 GHz Processor (Intel): Quad core @ 3.0 GHz",
+    "memory": "8 GB RAM",
+    "graphics": "AMD Radeon HD 7870 or R9 270/Nvidia GeForce GTX 660",
+    "directx": "Version 11",
+    "storage": "26 GB available space"
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

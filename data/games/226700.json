@@ -4,7 +4,7 @@
  "name": "Infestation: The New Beginning",
  "slug": "infestation-the-new-beginning",
  "source": "steam",
- "updatedAt": "2026-11-16",
+ "updatedAt": "2026-11-30",
  "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/226700/header.jpg?t=1732532491",
  "requirements": {
   "minimum": {
@@ -17,10 +17,15 @@
    },
    "gpu": {
     "raw": [
-     "Nvidia GTX 460/ATI Radeon HD 5850"
+     "Nvidia GeForce 205",
+     "AMD Radeon HD6250"
     ],
-    "ids": [],
-    "capabilityOnly": true
+    "ids": [
+     "nvidia-geforce-205-oem",
+     "amd-radeon-r7-250-1gb",
+     "amd-radeon-r7-250-2gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 4,
    "directX": 9,
@@ -51,8 +56,17 @@
     ]
    },
    "gpu": {
-    "raw": [],
-    "ids": []
+    "raw": [
+     "Nvidia GeForce GTX460",
+     "AMD Radeon HD5850 or superior"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-460-gf104-300-ka",
+     "nvidia-geforce-gtx-460-gf104-325",
+     "amd-radeon-hd-5850-1gb",
+     "amd-radeon-hd-5850-2gb"
+    ],
+    "source": "pcgamingwiki"
    },
    "ramGb": 6,
    "directX": 9,

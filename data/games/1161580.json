@@ -1,0 +1,92 @@
+{
+ "id": "1161580",
+ "appid": 1161580,
+ "name": "Hardspace: Shipbreaker",
+ "slug": "hardspace-shipbreaker",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161580/header.jpg?t=1779314331",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel i5-6600K",
+     "AMD Ryzen 3 1300X"
+    ],
+    "ids": [
+     "intel-core-i5-6600k",
+     "amd-ryzen-3-1300x"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "GeForce GTX 770",
+     "Radeon R9 380"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-770",
+     "amd-radeon-r9-380",
+     "amd-radeon-r9-380-2gb",
+     "amd-radeon-r9-380-4gb"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 4,
+   "directX": 11,
+   "storage": {
+    "gb": 4,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 (64-bit)",
+    "processor": "Intel i5-6600K / AMD Ryzen 3 1300X",
+    "memory": "8 GB RAM",
+    "graphics": "4 GB VRAM, GeForce GTX 770 / Radeon R9 380",
+    "directx": "Version 11",
+    "storage": "4 GB available space",
+    "additional notes": "30 FPS in 1920x1080."
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel i7-8700",
+     "AMD Ryzen 5 2600"
+    ],
+    "ids": [
+     "intel-core-i7-8700",
+     "amd-ryzen-5-2600"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "GeForce GTX 980 Ti",
+     "Radeon RX Vega 56"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-980-ti",
+     "amd-radeon-rx-vega-56"
+    ]
+   },
+   "ramGb": 16,
+   "vramGb": 6,
+   "directX": 11,
+   "storage": {
+    "gb": 4,
+    "ssd": false
+   },
+   "raw": {
+    "os": "Windows 10 (64-bit)",
+    "processor": "Intel i7-8700 / AMD Ryzen 5 2600",
+    "memory": "16 GB RAM",
+    "graphics": "6 GB VRAM, GeForce GTX 980 Ti / Radeon RX Vega 56",
+    "directx": "Version 11",
+    "storage": "4 GB available space",
+    "additional notes": "60 FPS in 1920x1080."
+   }
+  }
+ },
+ "linux": {
+  "protonTier": "gold"
+ }
+}

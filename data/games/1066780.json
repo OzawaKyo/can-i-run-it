@@ -1,0 +1,76 @@
+{
+ "id": "1066780",
+ "appid": 1066780,
+ "name": "Transport Fever 2",
+ "slug": "transport-fever-2",
+ "source": "steam",
+ "updatedAt": "2026-11-30",
+ "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066780/header.jpg?t=1727104059",
+ "requirements": {
+  "minimum": {
+   "cpu": {
+    "raw": [
+     "Intel i5-2300",
+     "AMD FX-6300"
+    ],
+    "ids": [
+     "intel-core-i5-2300",
+     "amd-fx-6300"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 560",
+     "AMD Radeon HD 7850 2GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-560",
+     "amd-radeon-hd-7850-2gb"
+    ]
+   },
+   "ramGb": 8,
+   "vramGb": 2,
+   "raw": {
+    "os": "Windows 7, 8 or 10 (64-bit)",
+    "processor": "Intel i5-2300 or AMD FX-6300",
+    "memory": "8 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 560 or AMD Radeon HD 7850, 2 GB VRAM"
+   }
+  },
+  "recommended": {
+   "cpu": {
+    "raw": [
+     "Intel i7-4770k",
+     "AMD Ryzen 5 1600"
+    ],
+    "ids": [
+     "intel-core-i7-4770k",
+     "amd-ryzen-5-1600",
+     "amd-ryzen-5-1600-af"
+    ]
+   },
+   "gpu": {
+    "raw": [
+     "NVIDIA GeForce GTX 1060",
+     "AMD Radeon RX 580 4GB"
+    ],
+    "ids": [
+     "nvidia-geforce-gtx-1060",
+     "nvidia-geforce-gtx-1060-6-gb",
+     "amd-radeon-rx-580-4gb"
+    ]
+   },
+   "ramGb": 16,
+   "vramGb": 4,
+   "raw": {
+    "os": "Windows 7, 8 or 10 (64-bit)",
+    "processor": "Intel i7-4770k or AMD Ryzen 5 1600",
+    "memory": "16 GB RAM",
+    "graphics": "NVIDIA GeForce GTX 1060 or AMD Radeon RX 580, 4 GB VRAM"
+   }
+  }
+ },
+ "linux": {
+  "native": true
+ }
+}
